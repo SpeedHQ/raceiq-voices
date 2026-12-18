@@ -14,18 +14,21 @@ jobs:
       - uses: oven-sh/setup-bun@v2
       - run: bun install --frozen-lockfile
       - name: Build every language pack
-        run: bun tools/build.ts all dist > dist-tags.txt
-      - name: Publish packs whose version tag does not exist yet
+        run: bun tools/build.ts all dist > dist-versions.txt
+      - name: Publish one release with every language pack
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          while read -r tag language; do
-            if gh release view "$tag" >/dev/null 2>&1; then
-              echo "$tag exists; skipping"
-              continue
-            fi
-            version="${tag##*-v}"
-            gh release create "$tag" "dist/live-engineer-voices-$language-$version.zip" "dist/live-engineer-voices-$language-$version.json" \
-              --target "$GITHUB_SHA" --title "RaceIQ voices $language v$version" \
-              --notes "Live Engineer voice pack for $language. See $language/ATTRIBUTION.md for sample credits."
-          done < dist-tags.txt
+          versions=$(cut -d' ' -f1 dist-versions.txt | sort -u)
+          if [ "$(echo "$versions" | wc -l)" -ne 1 ]; then
+            echo "Every language manifest must share one packageVersion; found: $versions" >&2
+            exit 1
+          fi
+          tag="voice-packs-v$versions"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "$tag exists; skipping"
+            exit 0
+          fi
+          gh release create "$tag" dist/live-engineer-voices-*.zip dist/live-engineer-voices-*.json \
+            --target "$GITHUB_SHA" --title "RaceIQ voices v$versions" \
+            --notes "Live Engineer voice packs, one zip per callout language. See each language's ATTRIBUTION.md for sample credits."

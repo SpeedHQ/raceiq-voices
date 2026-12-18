@@ -26,8 +26,8 @@ bun run voice:pack:install de
 
 ## Releasing
 
-1. Change voices, bump `packageVersion` in that language's `manifest.json`.
-2. Run the **Release voice packs** workflow. It builds every pack (`bun tools/build.ts all dist`) and publishes `voice-pack-<lang>-v<version>` for each version tag that does not exist yet. Published tags are never replaced.
+1. Change voices, then bump `packageVersion` in every language's `manifest.json` (all languages share one version).
+2. Run the **Release voice packs** workflow. It builds every pack (`bun tools/build.ts all dist`) and publishes one release, `voice-packs-v<version>`, with a `live-engineer-voices-<lang>-<version>.zip` and `.json` per language. Published tags are never replaced.
 
 ## Adding a voice
 

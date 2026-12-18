@@ -28,7 +28,7 @@ async function build(language: string, outDir: string): Promise<string> {
   await writeFile(join(outDir, `${name}.zip`), archive);
   const sidecar = { engineVersion: manifest.engineVersion, packageVersion: manifest.packageVersion, language, sha256: createHash("sha256").update(archive).digest("hex") };
   await writeFile(join(outDir, `${name}.json`), `${JSON.stringify(sidecar, null, 2)}\n`);
-  return `voice-pack-${language}-v${manifest.packageVersion}`;
+  return manifest.packageVersion;
 }
 
 const [selected = "all", outDir = join(ROOT, "dist")] = process.argv.slice(2);
