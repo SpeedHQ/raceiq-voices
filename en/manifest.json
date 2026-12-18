@@ -1,5 +1,5 @@
 {
-  "packageVersion": "3.1.0",
+  "packageVersion": "3.1.3",
   "engineVersion": 1,
   "language": "en",
   "defaultVoiceId": "aussie-short",
@@ -14,44 +14,54 @@
       "bytes": 1033448
     },
     {
-      "voiceId": "en-alba",
-      "displayName": "Alba",
-      "language": "en",
-      "gender": "female",
-      "path": "en-alba.safetensors",
-      "sha256": "082db6e1864d1f273b2791910f8e0350e2d076a9a67980cca1c783a6885a197e",
-      "bytes": 6243576,
-      "attribution": "Alba MacKenna (kyutai/tts-voices alba-mackenna/casual), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
       "voiceId": "en-fantine",
       "displayName": "Fantine",
       "language": "en",
       "gender": "female",
       "path": "en-fantine.safetensors",
-      "sha256": "61b66a5fb979d43724e9fc5d002e08c3393317d343f3565970f1b32ab25bdbc9",
+      "sha256": "50d93b66dbed95ca3ae2487656c2cc8815923e9b07a27cf14aefc2e588cddfed",
       "bytes": 6440184,
       "attribution": "VCTK, speaker p244 (kyutai/tts-voices vctk/p244_023_enhanced), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
     },
     {
-      "voiceId": "en-marius",
-      "displayName": "Marius",
+      "voiceId": "en-anna",
+      "displayName": "Anna",
       "language": "en",
-      "gender": "male",
-      "path": "en-marius.safetensors",
-      "sha256": "1ed6fcb7cc8af566379d14abbcfd266c4a2d65d493f2e57feb4c3a7459fd57b8",
-      "bytes": 6243576,
-      "attribution": "Unmute Voice Donation Project (kyutai/tts-voices voice-donations/Selfie), CC0 https://creativecommons.org/publicdomain/zero/1.0/"
+      "gender": "female",
+      "path": "en-anna.safetensors",
+      "sha256": "088da4ee3a54cc3fbfbb9fb82487e9c3f412f95c51fa268e4597cf6a20f48c60",
+      "bytes": 7619832,
+      "attribution": "VCTK, speaker p228 (kyutai/tts-voices vctk/p228_023_enhanced), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
     },
     {
-      "voiceId": "en-javert",
-      "displayName": "Javert",
+      "voiceId": "en-vera",
+      "displayName": "Vera",
+      "language": "en",
+      "gender": "female",
+      "path": "en-vera.safetensors",
+      "sha256": "d8b50faa2a9d202f738bdfc18fc0138164d5f77c0a87ff03e328e732547e8bb9",
+      "bytes": 6685944,
+      "attribution": "VCTK, speaker p229 (kyutai/tts-voices vctk/p229_023_enhanced), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "voiceId": "en-paul",
+      "displayName": "Paul",
       "language": "en",
       "gender": "male",
-      "path": "en-javert.safetensors",
-      "sha256": "5f0aa649d47ea4c5aa813c6ff8636720b84bc026e4e1525084f037f6cbcf1746",
-      "bytes": 6145272,
-      "attribution": "Unmute Voice Donation Project (kyutai/tts-voices voice-donations/Butter), CC0 https://creativecommons.org/publicdomain/zero/1.0/"
+      "path": "en-paul.safetensors",
+      "sha256": "59bfa4daad71e60af709139278b70ef41c9396acbed3fc6ec3ed7377379116b5",
+      "bytes": 6833400,
+      "attribution": "VCTK, speaker p259 (kyutai/tts-voices vctk/p259_023_enhanced), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "voiceId": "en-george",
+      "displayName": "George",
+      "language": "en",
+      "gender": "male",
+      "path": "en-george.safetensors",
+      "sha256": "dd63ac4c91ca428dc016d5132f200a54ce853fbe0bec19516582a9a30d90169f",
+      "bytes": 5948664,
+      "attribution": "VCTK, speaker p315 (kyutai/tts-voices vctk/p315_023_enhanced), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
     }
   ]
 }
