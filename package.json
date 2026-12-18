@@ -1,0 +1,11 @@
+{
+  "name": "raceiq-voices",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun tools/build.ts"
+  },
+  "dependencies": {
+    "fflate": "^0.8.2"
+  }
+}

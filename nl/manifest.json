@@ -1,0 +1,48 @@
+{
+  "packageVersion": "3.0.0",
+  "engineVersion": 1,
+  "language": "nl",
+  "defaultVoiceId": "nl-sanne",
+  "voices": [
+    {
+      "voiceId": "nl-sanne",
+      "displayName": "Sanne",
+      "language": "nl",
+      "gender": "female",
+      "path": "nl-sanne.safetensors",
+      "sha256": "34662e0e0b31e60c5da2d42b792c1d8a918ee7dcc07fb7e1d21e3e5814c4ebb3",
+      "bytes": 6489336,
+      "attribution": "CML-TTS (OpenSLR 146), speaker 1724, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "voiceId": "nl-eva",
+      "displayName": "Eva",
+      "language": "nl",
+      "gender": "female",
+      "path": "nl-eva.safetensors",
+      "sha256": "dd366d4beebc6e93533b547212f84509487b8fa4e5873e5c68de45c2687bd918",
+      "bytes": 6096120,
+      "attribution": "CML-TTS (OpenSLR 146), speaker 496, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "voiceId": "nl-daan",
+      "displayName": "Daan",
+      "language": "nl",
+      "gender": "male",
+      "path": "nl-daan.safetensors",
+      "sha256": "536084ec130e84c9fc66acee92bcdd1a34f855ebf552a48d778c0424db4022f8",
+      "bytes": 7079160,
+      "attribution": "CML-TTS (OpenSLR 146), speaker 2450, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "voiceId": "nl-bram",
+      "displayName": "Bram",
+      "language": "nl",
+      "gender": "male",
+      "path": "nl-bram.safetensors",
+      "sha256": "70ad5499c19ca43831fa35f4ef4527e57165c0fe1755e375c01f5bb02b57fbef",
+      "bytes": 6440184,
+      "attribution": "CML-TTS (OpenSLR 146), speaker 1775, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}

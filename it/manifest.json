@@ -1,0 +1,48 @@
+{
+  "packageVersion": "3.0.0",
+  "engineVersion": 1,
+  "language": "it",
+  "defaultVoiceId": "it-marco",
+  "voices": [
+    {
+      "voiceId": "it-giulia",
+      "displayName": "Giulia",
+      "language": "it",
+      "gender": "female",
+      "path": "it-giulia.safetensors",
+      "sha256": "275cf2ab64894aab58dfe7416c5cffe1494117e3aa3e64f7d8e6bc87b23ebb5c",
+      "bytes": 5653752,
+      "attribution": "CML-TTS (OpenSLR 146), speaker 8828, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "voiceId": "it-chiara",
+      "displayName": "Chiara",
+      "language": "it",
+      "gender": "female",
+      "path": "it-chiara.safetensors",
+      "sha256": "569c980a01ff2cf4851bb32bc3933105c7c8d9f3717468c207cc62db470cd259",
+      "bytes": 8357112,
+      "attribution": "CML-TTS (OpenSLR 146), speaker 2033, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "voiceId": "it-marco",
+      "displayName": "Marco",
+      "language": "it",
+      "gender": "male",
+      "path": "it-marco.safetensors",
+      "sha256": "7a639e21098ab9d5173e100ebaff46176b1117e8d20df7b3479cea2f698d8c86",
+      "bytes": 6931704,
+      "attribution": "CML-TTS (OpenSLR 146), speaker 12804, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "voiceId": "it-luca",
+      "displayName": "Luca",
+      "language": "it",
+      "gender": "male",
+      "path": "it-luca.safetensors",
+      "sha256": "69283357598d0193ad740bebe1019f165c8e264c97aeea597f09982cf0e41df3",
+      "bytes": 6440184,
+      "attribution": "CML-TTS (OpenSLR 146), speaker 1989, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}

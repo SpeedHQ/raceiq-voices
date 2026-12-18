@@ -1,0 +1,44 @@
+# RaceIQ voices
+
+Downloadable voice packs for the RaceIQ Live Engineer radio. Each callout language has its own pack of pre-converted [Pocket TTS](https://github.com/kyutai-labs/pocket-tts) voice embeddings (`.safetensors`). Converted voices load with Pocket TTS's public language models, so drivers need no Hugging Face account.
+
+| Language | Voices | Default |
+|---|---|---|
+| en | Aussie | Aussie |
+| de | Lena, Marie, Jonas, Lukas | Jonas |
+| fr | Camille, Chloé, Julien, Thomas | Camille |
+| it | Giulia, Chiara, Marco, Luca | Marco |
+| es | Lucía, Carmen, Javier, Diego | Lucía |
+| pt | Inês, Beatriz, Tiago, Rui | Tiago |
+| nl | Sanne, Eva, Daan, Bram | Sanne |
+
+## Layout
+
+`<lang>/manifest.json` lists every voice with its language, gender, SHA-256 and size; `<lang>/<voiceId>.safetensors` holds the embedding; `<lang>/ATTRIBUTION.md` credits the source recordings.
+
+## Using a pack
+
+RaceIQ downloads the pack for the selected callout language from this repo's releases (Live Engineer settings). Developers can install one directly from a RaceIQ checkout:
+
+```bash
+bun run voice:pack:install de
+```
+
+## Releasing
+
+1. Change voices, bump `packageVersion` in that language's `manifest.json`.
+2. Run the **Release voice packs** workflow. It builds every pack (`bun tools/build.ts all dist`) and publishes `voice-pack-<lang>-v<version>` for each version tag that does not exist yet. Published tags are never replaced.
+
+## Adding a voice
+
+Convert a clean 5-15 s mono recording in the target language with the gated voice-cloning model (accept the terms at https://huggingface.co/kyutai/pocket-tts and set `HF_TOKEN`):
+
+```bash
+pocket-tts export-voice clip.wav <lang>/<lang>-<name>.safetensors --language <german|french|italian|spanish|portuguese|dutch>
+```
+
+Add its manifest entry (voiceId, displayName, language, gender, path, sha256, bytes, attribution) and credit the source in `ATTRIBUTION.md`.
+
+## Licence
+
+The non-English voices are derived from CML-TTS (OpenSLR 146) recordings, licensed CC BY 4.0; see each `ATTRIBUTION.md`.

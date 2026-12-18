@@ -1,0 +1,31 @@
+name: Release voice packs
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Build every language pack
+        run: bun tools/build.ts all dist > dist-tags.txt
+      - name: Publish packs whose version tag does not exist yet
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          while read -r tag language; do
+            if gh release view "$tag" >/dev/null 2>&1; then
+              echo "$tag exists; skipping"
+              continue
+            fi
+            version="${tag##*-v}"
+            gh release create "$tag" "dist/live-engineer-voices-$language-$version.zip" "dist/live-engineer-voices-$language-$version.json" \
+              --target "$GITHUB_SHA" --title "RaceIQ voices $language v$version" \
+              --notes "Live Engineer voice pack for $language. See $language/ATTRIBUTION.md for sample credits."
+          done < dist-tags.txt

@@ -1,0 +1,48 @@
+{
+  "packageVersion": "3.0.0",
+  "engineVersion": 1,
+  "language": "pt",
+  "defaultVoiceId": "pt-tiago",
+  "voices": [
+    {
+      "voiceId": "pt-ines",
+      "displayName": "Inês",
+      "language": "pt",
+      "gender": "female",
+      "path": "pt-ines.safetensors",
+      "sha256": "13dc54b3d4a1f6a21bd06e571686289dabe9503cda91a1dadc4f9aa46b541e6c",
+      "bytes": 7570680,
+      "attribution": "CML-TTS (OpenSLR 146), speaker 12249, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "voiceId": "pt-beatriz",
+      "displayName": "Beatriz",
+      "language": "pt",
+      "gender": "female",
+      "path": "pt-beatriz.safetensors",
+      "sha256": "6a2c7756c06ca1b070ab930b79ff60c91859dc60d8a2ae1b47abc4b61a7fbd92",
+      "bytes": 6882552,
+      "attribution": "CML-TTS (OpenSLR 146), speaker 10199, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "voiceId": "pt-tiago",
+      "displayName": "Tiago",
+      "language": "pt",
+      "gender": "male",
+      "path": "pt-tiago.safetensors",
+      "sha256": "3b6ef6a52c7519cc3ff1cba0a2770b3cfc9e66ccfe7333631da3a42738154c3b",
+      "bytes": 6882552,
+      "attribution": "CML-TTS (OpenSLR 146), speaker 10107, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "voiceId": "pt-rui",
+      "displayName": "Rui",
+      "language": "pt",
+      "gender": "male",
+      "path": "pt-rui.safetensors",
+      "sha256": "56f44d7916ab4b82bc7d1d01c2ac55e112de0ccfcc902de6747fd788af672e1b",
+      "bytes": 5309688,
+      "attribution": "CML-TTS (OpenSLR 146), speaker 5677, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}
