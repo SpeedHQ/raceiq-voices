@@ -27,7 +27,7 @@ bun run voice:pack:install de
 ## Releasing
 
 1. Change voices, then bump `packageVersion` in every language's `manifest.json` (all languages share one version).
-2. Run the **Release voice packs** workflow. It builds every pack (`bun tools/build.ts all dist`) and publishes one release, `voice-packs-v<version>`, with a `live-engineer-voices-<lang>-<version>.zip` and `.json` per language. Published tags are never replaced.
+2. Run the **Release voice packs** workflow. It builds every pack (`bun tools/build.ts all dist`) and publishes one release, `voice-packs-v<version>`, with a `live-engineer-voices-<lang>-<version>.zip` and `.json` per language. Published tags are never replaced. The voice-packs release must stay the repo's Latest release; RaceIQ checks only that one.
 
 ## Adding a voice
 
