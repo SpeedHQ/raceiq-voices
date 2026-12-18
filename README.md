@@ -1,6 +1,6 @@
 # RaceIQ voices
 
-Downloadable voice packs for the RaceIQ Live Engineer radio. Each callout language has its own pack of pre-converted [Pocket TTS](https://github.com/kyutai-labs/pocket-tts) voice embeddings (`.safetensors`). Converted voices load with Pocket TTS's public language models, so drivers need no Hugging Face account.
+The Pocket TTS engine mirror (see [engine/](engine/README.md)) and downloadable voice packs for the RaceIQ Live Engineer radio. Each callout language has its own pack of pre-converted [Pocket TTS](https://github.com/kyutai-labs/pocket-tts) voice embeddings (`.safetensors`). Converted voices load with Pocket TTS's public language models, so drivers need no Hugging Face account.
 
 | Language | Voices | Default |
 |---|---|---|
