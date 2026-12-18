@@ -4,7 +4,7 @@ The Pocket TTS engine mirror (see [engine/](engine/README.md)) and downloadable 
 
 | Language | Voices | Default |
 |---|---|---|
-| en | Aussie | Aussie |
+| en | Aussie, Alba, Fantine, Marius, Javert | Aussie |
 | de | Lena, Marie, Jonas, Lukas | Jonas |
 | fr | Camille, Chloé, Julien, Thomas | Camille |
 | it | Giulia, Chiara, Marco, Luca | Marco |
@@ -37,8 +37,17 @@ Convert a clean 5-15 s mono recording in the target language with the gated voic
 pocket-tts export-voice clip.wav <lang>/<lang>-<name>.safetensors --language <german|french|italian|spanish|portuguese|dutch>
 ```
 
+
+English voices from the Pocket TTS catalog need no token; convert them with the engine binary RaceIQ ships so the state format matches:
+
+```bash
+pocket-tts export-voice <catalog-name> en/en-<name>.safetensors
+```
+
+Only use catalog voices whose source licence allows commercial use (CC BY or CC0; not Expresso or EARS).
+
 Add its manifest entry (voiceId, displayName, language, gender, path, sha256, bytes, attribution) and credit the source in `ATTRIBUTION.md`.
 
 ## Licence
 
-The non-English voices are derived from CML-TTS (OpenSLR 146) recordings, licensed CC BY 4.0; see each `ATTRIBUTION.md`.
+The non-English voices are derived from CML-TTS (OpenSLR 146) recordings, licensed CC BY 4.0. The added English voices come from Pocket TTS's catalog voices (CC BY 4.0 or CC0). See each `ATTRIBUTION.md`.
